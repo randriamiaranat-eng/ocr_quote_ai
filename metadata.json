@@ -1,0 +1,5 @@
+{
+  "name": "Betting Odds OCR",
+  "description": "Extract sports betting odds from screenshots and export to CSV.",
+  "requestFramePermissions": []
+}
